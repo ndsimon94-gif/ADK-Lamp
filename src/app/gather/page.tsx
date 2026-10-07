@@ -50,10 +50,16 @@ const EVENTS = [
     note: "All are welcome.",
   },
   {
+    image: "/images/event-launch-party-flyer.jpg",
+    kicker: "You're Invited",
     title: "ADK LAMP Launch Party",
+    subtitle: "Come Shine With Us",
+    tagline:
+      "Join us as we light the way for ADK LAMP, a new retreat and youth outreach center bringing peace, community, and purpose to the Adirondacks.",
     date: "Sunday, November 1",
-    time: "7:00 – 9:30 PM",
-    location: "Location TBD, Adirondacks — a Zoom option will also be available.",
+    time: "7 to 11 PM",
+    location: "Location details coming soon. In person preferred — a Zoom option will also be available.",
+    note: "Please RSVP to confirm your attendance: dtrachtensa@gmail.com or text 845-926-0271.",
   },
 ];
 

@@ -12,16 +12,6 @@ export const metadata: Metadata = {
 
 const FOUNDING_MEMBERS = [
   {
-    name: "Nicole Goldsmid",
-    role: "Community Director",
-    bio: [
-      "Nicole’s path of Dharma began at Naropa University, where she studied Buddhism, yoga and psychology and first encountered the transformative power of loving kindness meditation. She is a student of Garchen Rinpoche and Lama Tashi Topgyal and has been a meditation practitioner since 2011.",
-      "Alongside her study and practice of the Buddha Dharma, Nicole has pursued a deep interest in holistic health and healing, becoming a Nutritional Therapy Practitioner in 2025. She is passionate about meeting and supporting people right where they are; body, mind, and heart. She loves helping others discover greater connection, vitality, and well-being in their own lives.",
-      "As Community Director, Nicole is especially passionate about cultivating spaces where people feel genuinely welcomed, respected, and connected. She believes that every person deserves to be met with dignity, compassion, and an appreciation for their innate goodness and potential. She is inspired by the richness of diverse spiritual traditions and is committed to fostering an inclusive community where people can learn from one another, form meaningful connections, and feel at home.",
-      "A California native, Nicole has a deep love for the ocean and the natural world and regards nature as one of our greatest sources of wisdom, inspiration, and healing.",
-    ],
-  },
-  {
     name: "Nick Simon",
     role: "Technical Support",
     bio: [

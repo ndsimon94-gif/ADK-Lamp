@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ButtonLink } from "@/components/button-link";
 import { PageHero } from "@/components/page-hero";
-import { Section } from "@/components/section";
+import { PhotoFrame } from "@/components/photo-frame";
+import { Eyebrow, Section, SectionHeading } from "@/components/section";
 
 export const metadata: Metadata = {
   title: "Support ADK LAMP",
@@ -83,6 +84,30 @@ export default function SupportPage() {
               Donate with Venmo
             </ButtonLink>
           </div>
+        </div>
+      </Section>
+
+      <Section tone="alt">
+        <div className="mx-auto max-w-2xl text-center">
+          <Eyebrow>Legacy Giving</Eyebrow>
+          <SectionHeading className="mx-auto">Leave a Blessing on the Land</SectionHeading>
+          <p className="mt-6 font-body leading-relaxed text-ink/85">
+            Meaningful ways to support a lasting legacy — from naming a place on the
+            land to a small gift at any budget.
+          </p>
+        </div>
+        <div className="mx-auto mt-10 max-w-md">
+          <PhotoFrame
+            src="/images/support-leave-a-blessing-flyer.jpg"
+            alt="Leave a Blessing on the Land: ADK LAMP legacy giving opportunities"
+            aspect="aspect-[17/22]"
+            rounded
+          />
+        </div>
+        <div className="mt-8 flex justify-center">
+          <ButtonLink href="/contact?reason=Legacy Gift" variant="secondary">
+            Ask About a Legacy Gift
+          </ButtonLink>
         </div>
       </Section>
 
