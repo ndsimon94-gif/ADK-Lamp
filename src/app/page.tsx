@@ -6,6 +6,26 @@ import { Eyebrow, Section, SectionHeading } from "@/components/section";
 export default function Home() {
   return (
     <>
+      {/* Announcement */}
+      <section className="bg-maroon text-cream">
+        <div className="mx-auto max-w-4xl px-6 py-8 text-center sm:py-10">
+          <p className="font-body text-xs uppercase tracking-[0.2em] text-cream/70">
+            Announcement
+          </p>
+          <h2 className="mt-3 font-display text-2xl leading-snug sm:text-3xl">
+            ADK LAMP Announces Tashi Topgyal Rinpoche as Spiritual Director
+          </h2>
+          <p className="mt-2 font-display text-base italic text-cream/85 sm:text-lg">
+            Honoring an Authentic Lineage of Wisdom, Love, and Compassion
+          </p>
+          <p className="mx-auto mt-4 max-w-2xl font-body leading-relaxed text-cream/90">
+            It is with profound joy, gratitude, and devotion that the Adirondack
+            Loving Awareness Meditation Project (ADK LAMP) announces the appointment
+            of Tashi Topgyal Rinpoche as our lifelong Spiritual Director.
+          </p>
+        </div>
+      </section>
+
       {/* Hero */}
       <section className="relative overflow-hidden bg-cream">
         <div className="mx-auto grid max-w-5xl gap-12 px-6 pt-10 pb-20 sm:pt-14 sm:pb-28 lg:grid-cols-2 lg:items-center lg:pt-16 lg:pb-32">
