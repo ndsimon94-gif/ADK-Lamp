@@ -18,7 +18,6 @@ const FOUNDING_MEMBERS = [
       "Nick grew up in Westchester, New York and currently bases in Boulder, Colorado. He has been an avid traveler, entrepreneur, and meditation practitioner for the last 13 years. Currently, Nick works as a filmmaker and producer for his non-profit, Art of Mastery — an initiative to support artists, artisans, and masters around the world. He is also in school for counseling, with the hopes of bringing mindfulness and nature into therapeutic relationships. He is a student of Soto Zen Buddhism and aspires to bring this influence into his work.",
     ],
   },
-  { name: "Brooke McNamara", role: "Director of Spiritual and Community Oversight" },
   { name: "Nate Trachte", role: "Youth Program Director" },
   { name: "Alex Morton" },
   { name: "Wynde Kate" },
@@ -47,13 +46,11 @@ const BOARD_OF_TRUSTEES = [
     ],
   },
   { name: "Ashish Kothari" },
-  { name: "Sudhama" },
   { name: "Tharesa Lindsay" },
   { name: "Alex Mcdonald" },
   { name: "Dan Curtiss" },
   { name: "Alan Mcoy" },
   { name: "Gretchen Mills", role: "Vice President" },
-  { name: "Carly Domic Sobol" },
 ];
 
 const BOARD_WITH_BIO = BOARD_OF_TRUSTEES.filter((m) => m.bio);
