@@ -157,8 +157,8 @@ export default function AboutPage() {
             </p>
           </div>
           <PhotoFrame
-            src="/images/davis-and-mother.jpg"
-            alt="Davis Trachte and his mother smiling together"
+            src="/images/meditation-on-water.jpg"
+            alt="A teacher in seated meditation on a still Adirondack lake"
             rounded
           />
         </div>
