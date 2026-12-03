@@ -58,8 +58,8 @@ export default function Home() {
             </div>
           </div>
           <PhotoFrame
-            src="/images/founder-portrait.jpg"
-            alt="Davis Trachte seated in meditation"
+            src="/images/davis-with-teacher-shrine.jpg"
+            alt="Davis Trachte with his teacher in a shrine room"
             aspect="aspect-[4/5]"
             rounded
           />
